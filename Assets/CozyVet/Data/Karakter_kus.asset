@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4418720ec77692349948ace7adeedc23, type: 3}
+  m_Name: Karakter_kus
+  m_EditorClassIdentifier: CozyVet::CozyVet.CharacterData
+  displayName: "Ku\u015F"
+  isPet: 1
+  species: 2
+  front: {fileID: 21300000, guid: e41d5bb186e18aa44bad2f286720c1c0, type: 3}
+  walk: {fileID: 21300000, guid: 17a3a03a272701640bff88ed892ab0d3, type: 3}
+  sit: {fileID: 21300000, guid: d3eaeccf370363648b4b09f8bdf70f5c, type: 3}
+  headSpot: {x: -0.2653846, y: 0.5307692}
+  big: {fileID: 21300000, guid: 3e32b246e6f03304bb8b7f5bd6da0130, type: 3}
+  walkFacesLeft: 0
+  happyWord: "Cik cik! Te\u015Fekk\xFCrler!"
+  unlockLevel: 3
+  pawScene: {fileID: 21300000, guid: f2f867eb121c9894f9e3241dd6adadf5, type: 3}
+  feverScene: {fileID: 21300000, guid: 891e53bf663383b418206279dd095958, type: 3}
+  woundSpots:
+  - {x: -37, y: 103}
+  - {x: 52, y: 114}
+  - {x: 75, y: -4}
+  thermometerSpot: {x: 36, y: 56}
+  mouthSpot: {x: -55, y: 44}
+  combScene: {fileID: 0}
+  combDoneScene: {fileID: 0}
+  tangles: []

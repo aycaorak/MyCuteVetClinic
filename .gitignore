@@ -1,0 +1,39 @@
+# Unity'nin kendi oluşturduğu klasörler
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.utmp/
+
+# Kod düzenleyici dosyaları
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pdb
+*.mdb
+
+# Derleme çıktıları ve imza anahtarları
+*.apk
+*.aab
+*.unitypackage
+*.app
+*.keystore
+*.jks
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Oyunun eski kopyası ve eski ekran görüntüleri (güncel oyun: Assets/CozyVet)
+/CozyVet/
+/Ekranlar/

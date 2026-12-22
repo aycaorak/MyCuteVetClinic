@@ -1,0 +1,6 @@
+{
+  "name": "CozyVet",
+  "rootNamespace": "CozyVet",
+  "references": ["Unity.AI.Navigation", "UnityEngine.UI"],
+  "autoReferenced": true
+}

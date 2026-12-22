@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3fb100dabf335f244ae354f8d5fe0698, type: 3}
+  m_Name: Arac_Cimbiz
+  m_EditorClassIdentifier: CozyVet::CozyVet.ToolData
+  type: 0
+  displayName: "C\u0131mb\u0131z"
+  treatmentName: "K\u0131ym\u0131k & Bandaj"
+  howTo: "K\u0131ym\u0131klar\u0131 c\u0131mb\u0131zla \xE7ek, yaralara bant yap\u0131\u015Ft\u0131r."
+  icon: {fileID: 21300000, guid: 9935ec1bd0c855047b21f4bd4df60aee, type: 3}
+  lockedIcon: {fileID: 0}
+  unlockLevel: 1
+  price: 0

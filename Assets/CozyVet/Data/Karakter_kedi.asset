@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4418720ec77692349948ace7adeedc23, type: 3}
+  m_Name: Karakter_kedi
+  m_EditorClassIdentifier: CozyVet::CozyVet.CharacterData
+  displayName: Kedi
+  isPet: 1
+  species: 0
+  front: {fileID: 21300000, guid: baa5fbf341b99de47b0f34eb62b9a79c, type: 3}
+  walk: {fileID: 21300000, guid: f865e24767103c44a874b6ab3fbaa22f, type: 3}
+  sit: {fileID: 21300000, guid: 08b2ad326347db94db02a39dd36fdc94, type: 3}
+  headSpot: {x: -0.2423077, y: 0.4076923}
+  big: {fileID: 21300000, guid: 76d14e3affdd73c469081a0516f76425, type: 3}
+  walkFacesLeft: 1
+  happyWord: "Miyav! Te\u015Fekk\xFCrler!"
+  unlockLevel: 1
+  pawScene: {fileID: 21300000, guid: 85160b10962612a4582988a0e559f5b3, type: 3}
+  feverScene: {fileID: 21300000, guid: a38fa48240b004f4087e4511ce3e65b9, type: 3}
+  woundSpots:
+  - {x: -52, y: 80}
+  - {x: 33, y: 99}
+  - {x: 112, y: -48}
+  thermometerSpot: {x: 36, y: 37}
+  mouthSpot: {x: -79, y: -15}
+  combScene: {fileID: 21300000, guid: 04c6c6fa9a2f232408c7e13784980061, type: 3}
+  combDoneScene: {fileID: 21300000, guid: b62a0a1ea442ad3499f1c4f5baf74619, type: 3}
+  tangles:
+  - sprite: {fileID: 21300000, guid: d8e26b2587050654e87cb410199604e1, type: 3}
+    position: {x: 1.2, y: 167}
+    focus: {x: -4, y: 171}
+  - sprite: {fileID: 21300000, guid: 9990e4733a0fe404890a3961a22a2c71, type: 3}
+    position: {x: 1.8, y: 43.8}
+    focus: {x: -11, y: 48}
+  - sprite: {fileID: 21300000, guid: 4cc10c32412c9f34ca1e7e21d76729c6, type: 3}
+    position: {x: -6.5, y: -44.9}
+    focus: {x: 5, y: -39}
+  - sprite: {fileID: 21300000, guid: 4fb1418f5196afa47b4a70d89b0049c5, type: 3}
+    position: {x: -94.9, y: -125}
+    focus: {x: -82, y: -132}
+  - sprite: {fileID: 21300000, guid: 37ae0c7fc8423e84882ef745366fd239, type: 3}
+    position: {x: 86.9, y: -134.8}
+    focus: {x: 76, y: -157}

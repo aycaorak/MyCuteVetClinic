@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3fb100dabf335f244ae354f8d5fe0698, type: 3}
+  m_Name: Arac_Tarak
+  m_EditorClassIdentifier: CozyVet::CozyVet.ToolData
+  type: 2
+  displayName: Tarak
+  treatmentName: "T\xFCy Bak\u0131m\u0131"
+  howTo: "Kar\u0131\u015F\u0131k t\xFCyleri tarakla tek tek a\xE7."
+  icon: {fileID: 21300000, guid: 888e75e89a36e7c428ae35f41468f0f9, type: 3}
+  lockedIcon: {fileID: 0}
+  unlockLevel: 1
+  price: 0

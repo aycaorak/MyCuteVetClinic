@@ -1,0 +1,8 @@
+{
+  "name": "CozyVet.Tests",
+  "references": ["CozyVet", "UnityEngine.UI", "Unity.AI.Navigation", "UnityEngine.TestRunner", "UnityEditor.TestRunner"],
+  "precompiledReferences": ["nunit.framework.dll"],
+  "overrideReferences": true,
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"],
+  "autoReferenced": false
+}

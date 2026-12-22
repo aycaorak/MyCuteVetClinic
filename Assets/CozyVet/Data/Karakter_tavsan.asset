@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4418720ec77692349948ace7adeedc23, type: 3}
+  m_Name: Karakter_tavsan
+  m_EditorClassIdentifier: CozyVet::CozyVet.CharacterData
+  displayName: "Tav\u015Fan"
+  isPet: 1
+  species: 3
+  front: {fileID: 21300000, guid: 25bcf585db68411488a8a8143afe1eae, type: 3}
+  walk: {fileID: 21300000, guid: 4152c489550830f49af547a5523445cb, type: 3}
+  sit: {fileID: 21300000, guid: 91d9ff1a98f015f43a5ebb326dffaa21, type: 3}
+  headSpot: {x: -0.30384615, y: 0.4076923}
+  big: {fileID: 21300000, guid: d724ac8675f2dee4983ce4962085c727, type: 3}
+  walkFacesLeft: 1
+  happyWord: "K\u0131t\u0131r! Te\u015Fekk\xFCrler!"
+  unlockLevel: 2
+  pawScene: {fileID: 21300000, guid: ea3433f78eb49c54ab26272aaac31de9, type: 3}
+  feverScene: {fileID: 21300000, guid: ca3a4627d040276478e5a381587b1c4f, type: 3}
+  woundSpots:
+  - {x: -52, y: 80}
+  - {x: 33, y: 99}
+  - {x: 112, y: -48}
+  thermometerSpot: {x: 52, y: 37}
+  mouthSpot: {x: -86, y: -70}
+  combScene: {fileID: 21300000, guid: 6ee424b4ec1672a4281ef8e83829d0b1, type: 3}
+  combDoneScene: {fileID: 21300000, guid: cbe3dd6b35c0f484c88fd9a1d5c3d1c6, type: 3}
+  tangles:
+  - sprite: {fileID: 21300000, guid: f572067032ebbde4191aedf85cd80f73, type: 3}
+    position: {x: -57.1, y: 49.4}
+    focus: {x: -49, y: 43}
+  - sprite: {fileID: 21300000, guid: 0c73f775e84bf9f46a55fe939891fd6c, type: 3}
+    position: {x: 107.7, y: 44.9}
+    focus: {x: 109, y: 47}
+  - sprite: {fileID: 21300000, guid: 541716380d77a9547a4ed091d2314ab0, type: 3}
+    position: {x: 55.7, y: -27.4}
+    focus: {x: 51, y: -11}
+  - sprite: {fileID: 21300000, guid: 3d240db92b168b44ca45b67f40db16be, type: 3}
+    position: {x: 150.3, y: -49.7}
+    focus: {x: 150, y: -52}
+  - sprite: {fileID: 21300000, guid: a5d3f0dfd34acf64597d601e29f338c4, type: 3}
+    position: {x: -18.2, y: -114.9}
+    focus: {x: 1, y: -99}

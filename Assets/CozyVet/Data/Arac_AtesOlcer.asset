@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3fb100dabf335f244ae354f8d5fe0698, type: 3}
+  m_Name: Arac_AtesOlcer
+  m_EditorClassIdentifier: CozyVet::CozyVet.ToolData
+  type: 1
+  displayName: "Ate\u015F \xD6l\xE7er"
+  treatmentName: "Ate\u015F & \u015Eurup"
+  howTo: "Ate\u015Fini do\u011Fru anda \xF6l\xE7, \u015Furubunu ka\u015F\u0131kla i\xE7ir."
+  icon: {fileID: 21300000, guid: 77c6966e7ce956d40a03551a69182188, type: 3}
+  lockedIcon: {fileID: 21300000, guid: 89c33312d2e5f6b40b1ba329bf08200e, type: 3}
+  unlockLevel: 2
+  price: 300

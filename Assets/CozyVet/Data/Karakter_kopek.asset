@@ -1,0 +1,51 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4418720ec77692349948ace7adeedc23, type: 3}
+  m_Name: Karakter_kopek
+  m_EditorClassIdentifier: CozyVet::CozyVet.CharacterData
+  displayName: "K\xF6pek"
+  isPet: 1
+  species: 1
+  front: {fileID: 21300000, guid: ffa35d02eb130c2448a7d0bf1b33bef2, type: 3}
+  walk: {fileID: 21300000, guid: 1e449514b946d1d46a84ecf780ffbd0c, type: 3}
+  sit: {fileID: 21300000, guid: 97cfd362a6ace384f96f01eb35492904, type: 3}
+  headSpot: {x: -0.28846154, y: 0.43076923}
+  big: {fileID: 21300000, guid: 5032adcc31f3bb0418bfd6482b20b7a9, type: 3}
+  walkFacesLeft: 1
+  happyWord: "Hav! Te\u015Fekk\xFCrler!"
+  unlockLevel: 1
+  pawScene: {fileID: 21300000, guid: bd2ed4e26cd74d84f8927a657e472ec9, type: 3}
+  feverScene: {fileID: 21300000, guid: 4b3752e64c1489d4bbaa741663612dae, type: 3}
+  woundSpots:
+  - {x: -52, y: 80}
+  - {x: 33, y: 99}
+  - {x: 112, y: -48}
+  thermometerSpot: {x: 48, y: 25}
+  mouthSpot: {x: -88, y: -11}
+  combScene: {fileID: 21300000, guid: 300d31f1ad01e414aa74ccdd28f42c62, type: 3}
+  combDoneScene: {fileID: 21300000, guid: c76f43073ac3a1048818f7171720ac10, type: 3}
+  tangles:
+  - sprite: {fileID: 21300000, guid: 37959af833a04f848898379c2f2fab0c, type: 3}
+    position: {x: -22.3, y: 172.9}
+    focus: {x: -20, y: 173}
+  - sprite: {fileID: 21300000, guid: 2049f44efce088a4198863ba7fd4e206, type: 3}
+    position: {x: -62.8, y: 40.8}
+    focus: {x: -59, y: 36}
+  - sprite: {fileID: 21300000, guid: e870d74652726b3438037c2a8a7f56e4, type: 3}
+    position: {x: 88.1, y: 19.9}
+    focus: {x: 76, y: -12}
+  - sprite: {fileID: 21300000, guid: 25441aaa4d339da49bb587964db51534, type: 3}
+    position: {x: -90.8, y: -145.8}
+    focus: {x: -62, y: -132}
+  - sprite: {fileID: 21300000, guid: 516c2a23ab79f6346b8a6a6f77664ec8, type: 3}
+    position: {x: 107.1, y: -150.3}
+    focus: {x: 115, y: -172}

@@ -1,0 +1,623 @@
+fileFormatVersion: 2
+guid: 91e10e476ee565a429015571f397a2c8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8061233774051169684
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_0
+  - first:
+      213: 5913522641187785228
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_1
+  - first:
+      213: 7637452963834833191
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_2
+  - first:
+      213: 3882464881097900190
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_3
+  - first:
+      213: 8403938397809753971
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_4
+  - first:
+      213: 1052274313625077696
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_5
+  - first:
+      213: 2936315251266437024
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_6
+  - first:
+      213: 1603855007842655959
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_7
+  - first:
+      213: -4122010608366035586
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_8
+  - first:
+      213: 7841698969142150092
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_9
+  - first:
+      213: -7415676489120700146
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_10
+  - first:
+      213: -3008484193071826280
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_11
+  - first:
+      213: -2352350236897851277
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_12
+  - first:
+      213: 2154698826119928491
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_13
+  - first:
+      213: -2145669640967020292
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_14
+  - first:
+      213: -408918348029211181
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_15
+  - first:
+      213: -7417487932250616421
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_16
+  - first:
+      213: -199035647068055874
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_17
+  - first:
+      213: 2793578754419376690
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_18
+  - first:
+      213: 6821262710053604877
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_19
+  - first:
+      213: -5000787385817585998
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_20
+  - first:
+      213: -4787254226167855990
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_21
+  - first:
+      213: 8924594686974083535
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_22
+  - first:
+      213: -5380030379928970182
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_23
+  - first:
+      213: 2380207844431961379
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_24
+  - first:
+      213: 2386519268865003524
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_25
+  - first:
+      213: 6137613675787242750
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_26
+  - first:
+      213: 4203522565162460369
+    second: Gemini_Generated_Image (5)-Picsart-BackgroundRemover_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Owner_Woman1_Front
+      rect:
+        serializedVersion: 2
+        x: 727
+        y: 1283
+        width: 184
+        height: 276
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6a6c4eb79eb02090800000000000000
+      internalID: -8061233774051169684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Owner_Woman1_Walk
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 1290
+        width: 157
+        height: 269
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0a4a3fc28d011250800000000000000
+      internalID: 5913522641187785228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Owner_Woman1_Sit
+      rect:
+        serializedVersion: 2
+        x: 1609
+        y: 1290
+        width: 157
+        height: 264
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7292122710fadf960800000000000000
+      internalID: 7637452963834833191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Owner_Woman2_Front
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 1000
+        width: 169
+        height: 276
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9005ca3d3941e530800000000000000
+      internalID: 3882464881097900190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Owner_Woman2_Walk
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 1005
+        width: 160
+        height: 270
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37f37b36279c0a470800000000000000
+      internalID: 8403938397809753971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Owner_Woman2_Sit
+      rect:
+        serializedVersion: 2
+        x: 1612
+        y: 1004
+        width: 150
+        height: 271
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c704edb9ed6a9e00800000000000000
+      internalID: 1052274313625077696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Owner_Man1_Front
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 712
+        width: 143
+        height: 279
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc3c3435aaf43dc60800000000000000
+      internalID: 7841698969142150092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Owner_Man1_Walk
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 713
+        width: 147
+        height: 275
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09aeb8e589361990800000000000000
+      internalID: -7415676489120700146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Owner_Man1_Sit
+      rect:
+        serializedVersion: 2
+        x: 1588
+        y: 714
+        width: 169
+        height: 280
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a7397e097bf36d0800000000000000
+      internalID: -3008484193071826280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pet_Cat_Front
+      rect:
+        serializedVersion: 2
+        x: 755
+        y: 535
+        width: 138
+        height: 157
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd4493ddea335af0800000000000000
+      internalID: -408918348029211181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pet_Cat_Walk
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 539
+        width: 202
+        height: 151
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9d8470760acf0990800000000000000
+      internalID: -7417487932250616421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pet_Dog_Front
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 356
+        width: 165
+        height: 169
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e0d505b4ef9ae50800000000000000
+      internalID: 6821262710053604877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pet_Dog_Walk
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 362
+        width: 217
+        height: 163
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6a61f2e52a99ab0800000000000000
+      internalID: -5000787385817585998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pet_Bird_Front
+      rect:
+        serializedVersion: 2
+        x: 760
+        y: 202
+        width: 118
+        height: 146
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3c1683cfda4655b0800000000000000
+      internalID: -5380030379928970182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pet_Bird_Walk
+      rect:
+        serializedVersion: 2
+        x: 1142
+        y: 204
+        width: 170
+        height: 143
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d17f27c62380120800000000000000
+      internalID: 2380207844431961379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pet_Rabbit_Front
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 40
+        width: 157
+        height: 154
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efcc0e1ae1f2d2550800000000000000
+      internalID: 6137613675787242750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pet_Rabbit_Walk
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 47
+        width: 192
+        height: 153
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4e8d57089e55a30800000000000000
+      internalID: 4203522565162460369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 59b94e302fe00994582beafee1dc07e0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: False
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Gemini_Generated_Image (5)-Picsart-BackgroundRemover_12: -2352350236897851277
+      Gemini_Generated_Image (5)-Picsart-BackgroundRemover_13: 2154698826119928491
+      Gemini_Generated_Image (5)-Picsart-BackgroundRemover_14: -2145669640967020292
+      Gemini_Generated_Image (5)-Picsart-BackgroundRemover_17: -199035647068055874
+      Gemini_Generated_Image (5)-Picsart-BackgroundRemover_18: 2793578754419376690
+      Gemini_Generated_Image (5)-Picsart-BackgroundRemover_21: -4787254226167855990
+      Gemini_Generated_Image (5)-Picsart-BackgroundRemover_22: 8924594686974083535
+      Gemini_Generated_Image (5)-Picsart-BackgroundRemover_25: 2386519268865003524
+      Gemini_Generated_Image (5)-Picsart-BackgroundRemover_28: -1477920098
+      Gemini_Generated_Image (5)-Picsart-BackgroundRemover_6: 2936315251266437024
+      Gemini_Generated_Image (5)-Picsart-BackgroundRemover_7: 1603855007842655959
+      Gemini_Generated_Image (5)-Picsart-BackgroundRemover_8: -4122010608366035586
+      Owner_Man1_Front: 7841698969142150092
+      Owner_Man1_Sit: -3008484193071826280
+      Owner_Man1_Walk: -7415676489120700146
+      Owner_Woman1_Front: -8061233774051169684
+      Owner_Woman1_Sit: 7637452963834833191
+      Owner_Woman1_Walk: 5913522641187785228
+      Owner_Woman2_Front: 3882464881097900190
+      Owner_Woman2_Sit: 1052274313625077696
+      Owner_Woman2_Walk: 8403938397809753971
+      Pet_Bird_Front: -5380030379928970182
+      Pet_Bird_Walk: 2380207844431961379
+      Pet_Cat_Front: -408918348029211181
+      Pet_Cat_Walk: -7417487932250616421
+      Pet_Dog_Front: 6821262710053604877
+      Pet_Dog_Walk: -5000787385817585998
+      Pet_Rabbit_Front: 6137613675787242750
+      Pet_Rabbit_Walk: 4203522565162460369
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

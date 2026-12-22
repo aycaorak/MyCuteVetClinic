@@ -1,0 +1,6 @@
+{
+  "name": "CozyVet.Editor",
+  "rootNamespace": "CozyVet.EditorTools",
+  "references": ["CozyVet", "Unity.AI.Navigation", "UnityEngine.UI", "Unity.InputSystem", "Unity.RenderPipelines.Universal.Runtime"],
+  "includePlatforms": ["Editor"]
+}
